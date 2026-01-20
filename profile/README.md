@@ -1,8 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="wordmark-white.png">
-  <source media="(prefers-color-scheme: light)" srcset="wordmark-purple.png">
-  <img alt="CCIT Research Computing and Data logo" src="wordmark-purple.png">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="wordmark-white.png">
+    <source media="(prefers-color-scheme: light)" srcset="wordmark-purple.png">
+    <img alt="CCIT Research Computing and Data logo" src="wordmark-purple.png">
+  </picture>
+</p>
 
 Welcome to the new GitHub organization for the
 **Clemson Research Computing and Data (RCD) team**,
